@@ -1,0 +1,52 @@
+# Large satellite data & QGIS sidecar files
+data/raw/*
+!data/raw/.gitkeep
+data/tiles/train/*
+!data/tiles/train/.gitkeep
+data/tiles/val/*
+!data/tiles/val/.gitkeep
+data/tiles/test/*
+!data/tiles/test/.gitkeep
+data/labels/rgi7/*
+!data/labels/rgi7/.gitkeep
+*.tif
+*.tiff
+*.aux.xml
+*.ovr
+*.zip
+*.tar.gz
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.pkl
+*.joblib
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+service_account*.json
+earthengine_credentials*
+kaggle.json
+
+# Reference PDFs (copyrighted/large)
+paper/references/*.pdf
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
