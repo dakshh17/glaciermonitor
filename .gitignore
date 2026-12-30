@@ -13,6 +13,8 @@ data/labels/rgi7/*
 *.tiff
 *.aux.xml
 *.ovr
+*.gpkg-shm
+*.gpkg-wal
 *.zip
 *.tar.gz
 

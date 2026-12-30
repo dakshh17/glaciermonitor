@@ -33,7 +33,7 @@ glaciermonitor/
 - [x] **Phase 3:** Curated 10 core papers/datasets (+ 2 bonus) with verified DOIs & BibTeX in `paper/references/` *(PDF reading ongoing)*
 - [x] **Phase 4:** RGI 7.0 (`G-14`, `G-15`) + 5 harmonized Gangotri optical/DEM epochs (`2000–2025`, all `3–6% NaN`) + 3 Sentinel-1 SAR epochs (`2016, 2020, 2025`) + 7 Himalayan training basins (`~2000`) downloaded & verified
 - [x] **Phase 5:** Hand-corrected Gangotri 2025 test outline in QGIS (`data/labels/gangotri_2025_hand_corrected.gpkg`, valid geometry; 2 main glaciers edited: `00467` `−12.87 ha`, `00984` `−1.10 ha`)
-- [ ] **Phase 6:** Tile generation & glacier-ID train/val/test split
+- [x] **Phase 6:** Rasterized RGI 7.0 + 2025 test set into `1,048` clean `256×256` tiles (strict basin-level split: `902` train / `116` val / `30` Gangotri test; QGIS alignment verified)
 - [ ] **Phase 7:** Train & compare NDSI, Random Forest, U-Net, DeepLabV3+, SegFormer + ablation
 - [ ] **Phase 8:** Multi-year glacier area loss & snout retreat analysis
 - [ ] **Phase 9:** Glacial lake mapping & Zenodo inventory validation
