@@ -30,8 +30,8 @@ glaciermonitor/
 
 - [x] **Phase 0–1:** Scope, repo structure, GEE Community Tier & QGIS LTR setup
 - [x] **Phase 2:** Gangotri post-monsoon 2025 Sentinel-2 + Cloud Score+ + Copernicus 30 m DEM exported (`data/raw/gangotri_2025.tif`, local only) and inspected in QGIS
-- [ ] **Phase 3:** Read & log 8–10 reference papers
-- [ ] **Phase 4:** Download RGI 7.0 outlines & date-matched multi-year imagery
+- [x] **Phase 3:** Curated 10 core papers/datasets (+ 2 bonus) with verified DOIs & BibTeX in `paper/references/` *(PDF reading ongoing)*
+- [x] **Phase 4:** RGI 7.0 (`G-14`, `G-15`) + 5 harmonized Gangotri optical/DEM epochs (`2000–2025`, all `3–6% NaN`) + 3 Sentinel-1 SAR epochs (`2016, 2020, 2025`) + 7 Himalayan training basins (`~2000`) downloaded & verified
 - [ ] **Phase 5:** Hand-correct Gangotri test set in QGIS
 - [ ] **Phase 6:** Tile generation & glacier-ID train/val/test split
 - [ ] **Phase 7:** Train & compare NDSI, Random Forest, U-Net, DeepLabV3+, SegFormer + ablation
