@@ -4,3 +4,4 @@ Random Forest,test (Gangotri 2025),0.6154,0.9097,0.6555,0.7619,
 U-Net,test (Gangotri 2025),0.7605,0.8984,0.8321,0.864,0.6508
 DeepLabV3+,test (Gangotri 2025),0.7467,0.8867,0.8254,0.855,0.6483
 SegFormer,test (Gangotri 2025),0.7557,0.9266,0.8038,0.8609,0.6574
+Ensemble (U-Net + DeepLabV3+ + SegFormer),test (Gangotri 2025),0.7641,0.9118,0.825,0.8663,
