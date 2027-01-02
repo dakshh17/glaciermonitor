@@ -11,6 +11,7 @@ data/tiles_v2/
 data/raw_v2/
 data/labels/rgi7/*
 !data/labels/rgi7/.gitkeep
+data/labels/zenodo_hma/
 *.tif
 *.tiff
 *.aux.xml
