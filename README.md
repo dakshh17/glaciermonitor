@@ -35,7 +35,7 @@ glaciermonitor/
 - [x] **Phase 5:** Hand-corrected Gangotri 2025 test outline in QGIS (`data/labels/gangotri_2025_hand_corrected.gpkg`, valid geometry; 2 main glaciers edited: `00467` `−12.87 ha`, `00984` `−1.10 ha`)
 - [x] **Phase 6:** Rasterized RGI 7.0 + 2025 test set into `1,048` clean `256×256` tiles (strict basin-level split: `902` train / `116` val / `30` Gangotri test; QGIS alignment verified)
 - [x] **Phase 7:** Trained & evaluated 5 models + Ensemble on Kaggle Tesla T4 (`results/models/`): **Ensemble 0.7641 IoU / 0.8663 F1**, `U-Net` 0.7605, `SegFormer` 0.7557, `DeepLabV3+` 0.7467, `Random Forest` 0.6154, `NDSI > 0.4` 0.5832; ablation shows SWIR (`−0.095 IoU`) & DEM (`−0.022 IoU`) drive accuracy
-- [ ] **Phase 8:** Multi-year glacier area loss & snout retreat analysis
+- [x] **Phase 8:** Multi-year Gangotri Ensemble analysis (`2000–2025`, common `93.10%` valid footprint): `705.67 → 619.27 km²` (`−86.40 km²` / `−12.24%`), Gaumukh snout retreat `+90 m ± 30 m` (verified seasonal snow effect in `2010`: `NDSI>0.4` `64.04%` vs `30.07%` in `2020`); GeoJSONs & figures saved in `results/`
 - [ ] **Phase 9:** Glacial lake mapping & Zenodo inventory validation
 - [ ] **Phase 10:** South Lhonak Oct 2023 replay, quiet-lake false-alarm test & daily Telegram alerts
 - [ ] **Phase 11:** Streamlit dashboard & Community Cloud deployment
