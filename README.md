@@ -36,8 +36,8 @@ glaciermonitor/
 - [x] **Phase 6:** Rasterized RGI 7.0 + 2025 test set into `1,048` clean `256×256` tiles (strict basin-level split: `902` train / `116` val / `30` Gangotri test; QGIS alignment verified)
 - [x] **Phase 7:** Trained & evaluated 5 models + Ensemble on Kaggle Tesla T4 (`results/models/`): **Ensemble 0.7641 IoU / 0.8663 F1**, `U-Net` 0.7605, `SegFormer` 0.7557, `DeepLabV3+` 0.7467, `Random Forest` 0.6154, `NDSI > 0.4` 0.5832; ablation shows SWIR (`−0.095 IoU`) & DEM (`−0.022 IoU`) drive accuracy
 - [x] **Phase 8:** Multi-year Gangotri Ensemble analysis (`2000–2025`, common `93.10%` valid footprint): `705.67 → 619.27 km²` (`−86.40 km²` / `−12.24%`), Gaumukh snout retreat `+90 m ± 30 m` (verified seasonal snow effect in `2010`: `NDSI>0.4` `64.04%` vs `30.07%` in `2020`); GeoJSONs & figures saved in `results/`
-- [ ] **Phase 9:** Glacial lake mapping & Zenodo inventory validation
-- [ ] **Phase 10:** South Lhonak Oct 2023 replay, quiet-lake false-alarm test & daily Telegram alerts
+- [x] **Phase 9:** Visually verified & mapped Kedar Tal (`6.83 → 8.89 ha`), Vasudhara Tal (`45.7–51.6 ha`), and South Lhonak (`170.1 → 108.3 ha` SAR `VV < −16 dB`); proved `S1` outperforms optical `NDWI`/`MNDWI` post-burst
+- [x] **Phase 10:** Causal South Lhonak Oct 2023 replay flags **RED** on BOTH orbits (`Oct 7: −36.3%`, `Oct 10: −39.6%`); false-alarm audit (`1.16%` South Lhonak, `2.21%` Kedar Tal, `15.07%` Vasudhara Tal due to multi-track orbit overlap); daily GitHub Actions + Telegram notifier added
 - [ ] **Phase 11:** Streamlit dashboard & Community Cloud deployment
 - [ ] **Phase 12:** Research paper draft & presentation
 
