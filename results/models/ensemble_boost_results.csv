@@ -1,0 +1,6 @@
+Step,Val_IoU,IoU,Precision,Recall,F1,Clean_Recall,Debris_Recall,Note
+"1. Ensemble (equal, t=0.50)",0.671,0.7641,0.9118,0.825,0.8663,0.8574,0.6784,baseline
+2. + 8-view TTA,0.6767,0.7643,0.9132,0.8242,0.8664,0.8561,0.6796,"equal, t=0.50"
+3. + Val-tuned weights,0.6769,0.7627,0.9144,0.8214,0.8654,0.8531,0.6775,"w=(0.2, 0.4, 0.4)"
+4. + Val-tuned threshold,0.6802,0.7497,0.9311,0.7938,0.857,0.8269,0.644,t=0.6
+5. + Cleanup (specks/holes),0.6802,0.7489,0.9313,0.7928,0.8564,0.8256,0.644,"min=25px, hole=25px"
