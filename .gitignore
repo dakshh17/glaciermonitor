@@ -7,6 +7,8 @@ data/tiles/val/*
 !data/tiles/val/.gitkeep
 data/tiles/test/*
 !data/tiles/test/.gitkeep
+data/tiles_v2/
+data/raw_v2/
 data/labels/rgi7/*
 !data/labels/rgi7/.gitkeep
 *.tif
