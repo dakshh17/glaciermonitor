@@ -38,7 +38,7 @@ glaciermonitor/
 - [x] **Phase 8:** Multi-year Gangotri Ensemble analysis (`2000–2025`, common `93.10%` valid footprint): `705.67 → 619.27 km²` (`−86.40 km²` / `−12.24%`), Gaumukh snout retreat `+90 m ± 30 m` (verified seasonal snow effect in `2010`: `NDSI>0.4` `64.04%` vs `30.07%` in `2020`); GeoJSONs & figures saved in `results/`
 - [x] **Phase 9:** Visually verified & mapped Kedar Tal (`6.83 → 8.89 ha`), Vasudhara Tal (`45.7–51.6 ha`), and South Lhonak (`170.1 → 108.3 ha` SAR `VV < −16 dB`); proved `S1` outperforms optical `NDWI`/`MNDWI` post-burst
 - [x] **Phase 10:** Causal South Lhonak Oct 2023 replay flags **RED** on BOTH orbits (`Oct 7: −36.3%`, `Oct 10: −39.6%`); false-alarm audit (`1.16%` South Lhonak, `2.21%` Kedar Tal, `15.07%` Vasudhara Tal due to multi-track orbit overlap); daily GitHub Actions + Telegram notifier added
-- [ ] **Phase 11:** Streamlit dashboard & Community Cloud deployment
+- [x] **Phase 11:** Built 4-page dark-slate Streamlit dashboard (`dashboard/app.py`: Glacier Map, Change & Models, Glacial Lakes, About & Limits) with lean `requirements.txt` & `.streamlit/config.toml` ready for free Streamlit Community Cloud deploy
 - [ ] **Phase 12:** Research paper draft & presentation
 
 ## Phase 2 Scripts
